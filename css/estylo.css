@@ -1,0 +1,76 @@
+.corfundoum{
+   background-color: rgb(114, 5, 165);
+    border-radius:25px; 
+}
+.dois{
+    background-color: rgb(172, 147, 230);
+    width:1600px;
+    height:500px;
+    
+}
+.quatro{
+    text-align: left;
+    background-color: rgb(248, 204, 244);
+    border-radius:65px; 
+    width:700px;
+    height:400px;
+    
+}
+.que{
+    border-radius:115px; 
+    align-items:right ;
+}
+.titulo{
+   text-align: center;
+    color: black;
+}
+.titi{
+   text-align: left;
+    color: blue;
+}
+.bebe{
+    color: black;
+}
+.txt{
+    text-align: start;
+    padding: 10px;
+    width:700px;
+    color: rgb(8, 29, 87);
+}
+li{
+    text-align: center;
+}
+
+
+img{
+    margin:25px;
+    width:198px;
+    padding:15px;
+    border-radius:65px;
+}
+body{
+    background-color: rgb(97, 18, 255);
+}
+h1{
+    text-align: center;
+    color: aliceblue;
+}
+h3{
+    text-align: center;
+    color: rgb(0, 255, 157);
+}
+.int{
+    text-align: center;
+    width: 2500px;
+    height:15px;
+}
+.cent{
+    text-align: center;
+    width: 300px;
+    height: 15px;
+}
+.final{
+    text-align: center;
+    width: 1500px;
+    height: 15px;
+}
